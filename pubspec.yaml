@@ -1,0 +1,23 @@
+name: order_app
+description: Offline-first order management app (Digital Heroes task submission).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.3                 # local persistent storage (survives app restart)
+  path: ^1.9.0
+  connectivity_plus: ^6.0.3       # detects when connectivity returns, to trigger sync
+  uuid: ^4.4.0                    # client-generated IDs so offline-created records don't collide
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  sqflite_common_ffi: ^2.3.3      # runs sqflite tests on desktop/CI, no device needed
+
+flutter:
+  uses-material-design: true
